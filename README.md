@@ -2,7 +2,7 @@
 
 Pipeline décisionnel complet (End-to-End) permettant d'ingérer, nettoyer, modéliser et analyser les opérations immobilières du Groupe **Al Omrane** au Maroc (Chiffre d'Affaires, Superficie, Coûts et Marges).
 
-![Dashboard Power BI](assets/Dashboard_Omrane.png)
+![Dashboard Power BI](Dashboard_Omrane.png)
 
 ---
 
